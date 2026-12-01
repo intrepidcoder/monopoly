@@ -2787,6 +2787,10 @@ window.onload = function() {
 
 		currentCell = document.getElementById("cell" + i);
 
+	if (s.groupNumber >= 3) {
+		currentCell.style.boxShadow = "inset 0 8px 0 " + s.color;
+	}
+
 		currentCellAnchor = currentCell.appendChild(document.createElement("div"));
 		currentCellAnchor.id = "cell" + i + "anchor";
 		currentCellAnchor.className = "cell-anchor";
